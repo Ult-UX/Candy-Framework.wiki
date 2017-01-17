@@ -1,5 +1,5 @@
 * [Home](https://github.com/Ult-UX/Candy-Framework/wiki)
-* [Core](https://github.com/Ult-UX/Candy-Framework/wiki/Core)
+* [Component](https://github.com/Ult-UX/Candy-Framework/wiki/component)
  * [Autoloader](https://github.com/Ult-UX/Candy-Framework/wiki/Autoloader)
  * [Route](https://github.com/Ult-UX/Candy-Framework/wiki/Route)
 * [Library](https://github.com/Ult-UX/Candy-Framework/wiki/Library)
