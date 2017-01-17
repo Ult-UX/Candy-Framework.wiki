@@ -1,6 +1,6 @@
 * [Home](https://github.com/Ult-UX/Candy-Framework/wiki)
 * [组件/Component](https://github.com/Ult-UX/Candy-Framework/wiki/Component)
- * [Autoloader](https://github.com/Ult-UX/Candy-Framework/wiki/Autoloader)
+ * [自动加载/Autoloader](https://github.com/Ult-UX/Candy-Framework/wiki/Autoloader)
  * [Route](https://github.com/Ult-UX/Candy-Framework/wiki/Route)
 * [包/Bundle](https://github.com/Ult-UX/Candy-Framework/wiki/Bundle)
 * [MVC](https://github.com/Ult-UX/Candy-Framework/wiki/MVC)
