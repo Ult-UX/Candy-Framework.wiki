@@ -7,6 +7,7 @@
  * [输入处理/Input](https://github.com/Ult-UX/Candy-Framework/wiki/Input)
  * [错误处理/Error](https://github.com/Ult-UX/Candy-Framework/wiki/Error)
 * [包/Bundle](https://github.com/Ult-UX/Candy-Framework/wiki/Bundle)
+ * [模板引擎/Error](https://github.com/Ult-UX/Candy-Framework/wiki/bundle/Parser)
 * [框架/Framework](https://github.com/Ult-UX/Candy-Framework/wiki/Framework)
  * [控制器/Controller](https://github.com/Ult-UX/Candy-Framework/wiki/Controller)
  * [模型/Model](https://github.com/Ult-UX/Candy-Framework/wiki/Model)
