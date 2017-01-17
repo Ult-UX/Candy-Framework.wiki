@@ -4,3 +4,6 @@
  * [Route](https://github.com/Ult-UX/Candy-Framework/wiki/Route)
 * [Library](https://github.com/Ult-UX/Candy-Framework/wiki/Library)
 * [MVC](https://github.com/Ult-UX/Candy-Framework/wiki/MVC)
+ * [Controller](https://github.com/Ult-UX/Candy-Framework/wiki/Controller)
+ * [Model](https://github.com/Ult-UX/Candy-Framework/wiki/Model)
+ * [View](https://github.com/Ult-UX/Candy-Framework/wiki/View)
